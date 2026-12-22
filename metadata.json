@@ -1,0 +1,9 @@
+{
+  "name": "Desktop Note Pin",
+  "description": "Pin one Sticky Notes window to the desktop: sticky across workspaces, kept below all other windows, and locked in place. Pick which note by a keyword in its title. Other notes behave normally.",
+  "uuid": "desktop-note-pin@Abrahamthefirst.github",
+  "version": 1,
+  "shell-version": ["50"],
+  "url": "https://github.com/Abrahamthefirst/gnome-desktop-note-pin",
+  "settings-schema": "org.gnome.shell.extensions.desktop-note-pin"
+}

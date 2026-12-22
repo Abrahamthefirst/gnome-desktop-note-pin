@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.desktop-note-pin"
+          path="/org/gnome/shell/extensions/desktop-note-pin/">
+    <key name="app-match" type="s">
+      <default>'vixalien'</default>
+      <summary>Substring matched (case-insensitive) against a window's app id / WM class</summary>
+    </key>
+    <key name="pin-keyword" type="s">
+      <default>'📌'</default>
+      <summary>A note is pinned when this text appears in its window title (its first line)</summary>
+    </key>
+    <key name="keep-below" type="b">
+      <default>true</default>
+      <summary>Keep the pinned note below all other windows (desktop-widget behaviour)</summary>
+    </key>
+    <key name="lock-position" type="b">
+      <default>false</default>
+      <summary>Force the pinned note to stay at the saved position</summary>
+    </key>
+    <key name="pos-x" type="i">
+      <default>1200</default>
+      <summary>Locked X position of the pinned note</summary>
+    </key>
+    <key name="pos-y" type="i">
+      <default>80</default>
+      <summary>Locked Y position of the pinned note</summary>
+    </key>
+  </schema>
+</schemalist>
